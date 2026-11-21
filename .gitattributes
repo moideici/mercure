@@ -1,3 +1,5 @@
 * text=auto eol=lf
 *.mer binary
 *.janus binary
+mercure-rs/vecteurs/** -text
+mercure-rs/tests/echantillons/** -text
