@@ -1,0 +1,87 @@
+{
+  "format": "Mercure v1 : T (32) || sel (32) || N emplacements de 1632 octets, N dans {1, 2, 4, 8} || corps STREAM (spec/mercure-v1.md)",
+  "clair": "octet k = (31*k + 7) mod 256, sur clair_longueur octets",
+  "graines": "identité X-Wing du destinataire i (à partir de 0) : 32 octets valant i+1 ; mêmes identités que les vecteurs de Janus",
+  "vecteurs": [
+    {
+      "nom": "vide",
+      "fichier": "vide.mer",
+      "taille": 1787,
+      "emplacements": 1,
+      "sha256_fichier": "922d3ecf737c023d9d7c15437afe7495312bfbb997926280ff1532f89c5bde72",
+      "ouverture": { "type": "identites", "chacune_ouvre": ["0101010101010101010101010101010101010101010101010101010101010101"] },
+      "clair_longueur": 0,
+      "sha256_clair": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "nom": "une-cle",
+      "fichier": "une-cle.mer",
+      "taille": 1754,
+      "emplacements": 1,
+      "sha256_fichier": "9380a7100a5cce4ab199ed231128cf34731ebcf8664b893be6852bc811171fd3",
+      "ouverture": { "type": "identites", "chacune_ouvre": ["0101010101010101010101010101010101010101010101010101010101010101"] },
+      "clair_longueur": 13,
+      "sha256_clair": "dc898e8ef5663ef7a22697ee877b3c4d62ac6f2a60d87187432172e46ece2cc4"
+    },
+    {
+      "nom": "mot-de-passe",
+      "fichier": "mot-de-passe.mer",
+      "taille": 1776,
+      "emplacements": 1,
+      "sha256_fichier": "b3cb5646e1e00fed9e9e995eb4ce55324ff48342cd8f840f111daa7eae3976e7",
+      "ouverture": { "type": "mot_de_passe", "valeur": "mercure" },
+      "clair_longueur": 13,
+      "sha256_clair": "dc898e8ef5663ef7a22697ee877b3c4d62ac6f2a60d87187432172e46ece2cc4"
+    },
+    {
+      "nom": "deux-cles",
+      "fichier": "deux-cles.mer",
+      "taille": 3534,
+      "emplacements": 2,
+      "sha256_fichier": "85fb42cb720b649fa2ae381b5d041f41178b966cfb0db5dcf01d4b5a31de64ad",
+      "ouverture": { "type": "identites", "chacune_ouvre": ["0101010101010101010101010101010101010101010101010101010101010101", "0202020202020202020202020202020202020202020202020202020202020202"] },
+      "clair_longueur": 100,
+      "sha256_clair": "c22e490daa445fb2fba44278c022df135310fd278cabca4ad7919eddcccd1dce"
+    },
+    {
+      "nom": "trois-cles",
+      "fichier": "trois-cles.mer",
+      "taille": 7779,
+      "emplacements": 4,
+      "sha256_fichier": "79de20b88b191674e08762404e9b33117cd751626906976a150abf078f178102",
+      "ouverture": { "type": "identites", "chacune_ouvre": ["0101010101010101010101010101010101010101010101010101010101010101", "0202020202020202020202020202020202020202020202020202020202020202", "0303030303030303030303030303030303030303030303030303030303030303"] },
+      "clair_longueur": 1000,
+      "sha256_clair": "5097e7d587352f5097062ae679f37bda5802d9f875aba14c8cb4d1a188ada179"
+    },
+    {
+      "nom": "huit-cles",
+      "fichier": "huit-cles.mer",
+      "taille": 14641,
+      "emplacements": 8,
+      "sha256_fichier": "f083e52ce5b77c114dc957c98274777abe8ce7cda8f40ca158d7f35de29407bc",
+      "ouverture": { "type": "identites", "chacune_ouvre": ["0101010101010101010101010101010101010101010101010101010101010101", "0202020202020202020202020202020202020202020202020202020202020202", "0303030303030303030303030303030303030303030303030303030303030303", "0404040404040404040404040404040404040404040404040404040404040404", "0505050505050505050505050505050505050505050505050505050505050505", "0606060606060606060606060606060606060606060606060606060606060606", "0707070707070707070707070707070707070707070707070707070707070707", "0808080808080808080808080808080808080808080808080808080808080808"] },
+      "clair_longueur": 1000,
+      "sha256_clair": "5097e7d587352f5097062ae679f37bda5802d9f875aba14c8cb4d1a188ada179"
+    },
+    {
+      "nom": "un-bloc-exact",
+      "fichier": "un-bloc-exact.mer",
+      "taille": 69556,
+      "emplacements": 1,
+      "sha256_fichier": "913a9cb91aa3e09646a2189ea4c8cd0bfcf0befcf277b6148ab4e5f68bdcee59",
+      "ouverture": { "type": "identites", "chacune_ouvre": ["0101010101010101010101010101010101010101010101010101010101010101"] },
+      "clair_longueur": 65536,
+      "sha256_clair": "ef4636928161808e87035fa51983821677527ccd9661991c5d0126a778b2268a"
+    },
+    {
+      "nom": "deux-blocs",
+      "fichier": "deux-blocs.mer",
+      "taille": 69610,
+      "emplacements": 1,
+      "sha256_fichier": "f93ef08cf5ab4105dbae23e5d1a56434a62d79028298a438a4a1c4dd30f5d944",
+      "ouverture": { "type": "identites", "chacune_ouvre": ["0101010101010101010101010101010101010101010101010101010101010101"] },
+      "clair_longueur": 65537,
+      "sha256_clair": "74f3260f4a9adaf7271c910ba2d111dbae7a176afb487e1b7f655897eadf1093"
+    }
+  ]
+}
