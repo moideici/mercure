@@ -1,0 +1,8 @@
+# Compilation Rust
+mercure-rs/target/
+
+# Configuration locale de l'outil d'édition
+.claude/
+
+# Fichiers temporaires de mercure (écriture atomique)
+*.mercure-tmp
